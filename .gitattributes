@@ -1,0 +1,7 @@
+# Preserve exact frozen SHA-256 checksums across Windows/macOS/Linux clones
+rareanchor/rareanchor.py binary
+rareanchor/rareanchor.R binary
+rareanchor/RAREANCHOR_V21_FROZEN_SHA256.txt binary
+*.mtx binary
+*.py text eol=lf
+*.R text eol=lf

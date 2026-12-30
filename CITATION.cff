@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "RareAnchor v2.1: Competing-lineage chimeric-null calibration for ultra-rare cell spatial deconvolution"
+message: "If you use RareAnchor v2.1 in your research, please cite the accompanying manuscript."
+authors:
+  - family-names: Chen
+    given-names: Zhiyuan
+    orcid: https://orcid.org/0009-0004-0757-897X
+  - family-names: Fan
+    given-names: Qingbin
+  - family-names: Wu
+    given-names: Jize
+  - family-names: Lu
+    given-names: Wenyuan
+  - family-names: Zhang
+    given-names: Chiruo
+  - family-names: Zheng
+    given-names: Tong
+  - family-names: Yang
+    given-names: Yang
+    orcid: https://orcid.org/0000-0001-7432-4735
+version: "2.1.0"
+license: MIT
+date-released: "2026-12-30"

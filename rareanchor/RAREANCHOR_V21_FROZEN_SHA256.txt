@@ -1,0 +1,10 @@
+# RareAnchor v2.1 Historical Code Freeze & Post-Audit Default-Mode Patch SHA-256 Record
+# Original pre-blind v2.1 scoring-core freeze (2026-12-27T16:15:33.612117+00:00):
+#   87fba321ca00d07aa452ab4105d00c192066437d93da1818039e8042587a84ab  rareanchor.py
+#   8b241bd4c382816add8f05ac24b7e6a615bead058757a4c8b1034f39b2fbd319  rareanchor.R
+# Post-audit patch (v2.1.1 default-mode guard ONLY; zero scoring math modified):
+#   - Default mode changed from 'auto' to 'dual'
+#   - Optional mode='auto' switches to 'union' only when dual_pct < 0.12% AND n_dual < 5
+#   - Verified max|delta| = 0.0 across all 140 LUAD + 5-cancer blind benchmark rows
+4cfde1dda34e77586051535a335b580ce0a5ffd73c6fcec83688b556f52baef1  rareanchor.py
+cf681679635a3c53bb8ed5a28288f40c78c65cde0e7dabf4a3a16e4f5dc59ac2  rareanchor.R
