@@ -18,6 +18,9 @@ In R (`Matrix` package required):
 source("run_quickstart.R")
 ```
 
+## Full Benchmark Reproduction Environment
+The quickstart above only requires `numpy`, `scipy`, `pandas`, and `scikit-learn` (or `Matrix` in R). Re-running the full manuscript benchmark scripts (distributed in the journal's `Analysis_Code_Portable.zip`) additionally requires `statsmodels>=0.14`, `matplotlib>=3.7`, `Pillow>=9.5`, and `h5py>=3.8`, plus setting `RAREANCHOR_WORK_DIR` to a directory containing `multi_rare/inputs/`, `multi_rare/outputs/`, `multi_rare/outputs_new_engines/`, `kglar_outputs/`, `GSE311609/` (`GSM9509134` L1, `GSM9509135` L3, `GSM9509136` L5, `GSM9509138` L7), `Cervilla_2026/`, and `US_Avaden_X5K/`.
+
 ## Example Data
 `example_data/` contains one public LUAD Xenium Prime 5K pseudo-Visium section (`GSE311609_L5`, 683 55-µm spots; Bilous et al., *Nat Methods* 2026) and its matching `CARD` proportions for reproducible verification.
 
